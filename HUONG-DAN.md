@@ -1,17 +1,18 @@
-# Cách lấy file APK (không cần Android Studio)
+# KIM LONG – TÍNH LƯƠNG PRO: tải và cài APK
 
-1. Tạo tài khoản miễn phí tại github.com (nếu chưa có).
-2. Bấm dấu + góc trên phải > New repository. Đặt tên tùy ý (ví dụ: kimlong-luong), chọn Private, bấm Create.
-3. Trong repository mới, bấm "uploading an existing file". Giải nén file ZIP này, kéo TOÀN BỘ nội dung thư mục
-   (gồm www, .github, package.json, capacitor.config.json, .gitignore) vào. Lưu ý thư mục ".github" là thư mục ẩn:
-   nếu không thấy, bật "hiện tệp ẩn" trên máy tính, hoặc tạo file .github/workflows/build-apk.yml thủ công và dán nội dung.
-4. Bấm Commit changes.
-5. Vào tab Actions. Quy trình "Build APK" tự chạy (khoảng 5–10 phút). Nếu không tự chạy: chọn "Build APK" > Run workflow.
-6. Khi có dấu tick xanh, bấm vào lần chạy đó, kéo xuống mục Artifacts, tải "KimLong-TinhLuong-APK" (file .zip).
-7. Giải nén ra app-debug.apk, chuyển vào điện thoại, mở file để cài. Android sẽ hỏi cho phép "cài từ nguồn không xác định": chọn Cho phép.
+## Tải APK về điện thoại
+1. Trên điện thoại, mở: https://github.com/kimlong258789-gif/KIM-LONG-TINH-LUONG-PRO/releases/latest
+2. Ở mục **Assets**, bấm **KimLong-TinhLuong-Pro.apk** để tải về.
+3. Mở file vừa tải. Nếu Android hỏi "cài ứng dụng từ nguồn không xác định", chọn **Cho phép**, rồi bấm **Cài đặt**.
+4. Nếu đã cài bản cũ mà báo lỗi khi cài, hãy gỡ bản cũ trước (nhớ sao lưu dữ liệu trước khi gỡ).
 
-Ghi chú
-- Dữ liệu lưu trong app trên điện thoại. Hãy dùng Lịch sử lương > Sao lưu để chia sẻ file sao lưu ra Zalo/Drive.
-- Xuất Excel và Sao lưu sẽ mở bảng chia sẻ của Android để bạn chọn nơi lưu.
-- Nút "In A4" không dùng được trong app; hãy xuất Excel.
-- Gỡ app sẽ mất dữ liệu nếu chưa sao lưu.
+## Khi sửa ứng dụng
+Mỗi lần thay đổi file trong thư mục `www` và đẩy lên nhánh `main`, GitHub Actions tự build lại (khoảng 5–10 phút)
+và đăng một bản APK mới vào mục Releases. Có thể chạy tay: tab **Actions** > **Build APK** > **Run workflow**.
+
+## Ghi chú khi dùng app
+- Dữ liệu lưu ngay trong điện thoại, không cần mạng.
+- Xuất Excel, xuất PDF và Sao lưu: file được lưu vào thư mục Tài liệu/KimLong (nếu máy cho phép) và mở bảng chia sẻ
+  để gửi qua Zalo, Google Drive hoặc lưu vào thư mục khác.
+- In A4: trong app sẽ tạo file PDF khổ A4, mở file đó để in.
+- Gỡ app sẽ mất dữ liệu: hãy bấm **Sao lưu dữ liệu** định kỳ và cất file sao lưu ở Zalo/Drive. Dùng **Khôi phục** để lấy lại.
